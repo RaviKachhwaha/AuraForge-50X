@@ -56,14 +56,14 @@ This is a general pinout
 
 This is a 3D view screenshot of case for board.
 
-| ![](https://github.com/RaviKachhwaha/AuraForge-50X/blob/main/docs/images/Case/Board%20case%203D%20Orthographic%20view.png) | 
+| ![](https://github.com/RaviKachhwaha/AuraForge-50X/blob/main/docs/images/Board_3D_Case.png) | 
 | --- | 
 
 ## 3D image of speakers case 
 
 This is a 3D view screenshot of case for speakers.
 
-| ![](https://github.com/RaviKachhwaha/AuraForge-50X/blob/main/docs/images/Case/image.png) | 
+| ![](https://github.com/RaviKachhwaha/AuraForge-50X/blob/main/docs/images/image.png) | 
 | --- | 
 
 Note :- I not use 3D printing for case of speakers and not added to BOM list due to the cost is very high but if any one want to get this 3D they will get files in 3D files folder.
