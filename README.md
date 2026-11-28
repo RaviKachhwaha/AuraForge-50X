@@ -59,6 +59,8 @@ This is a 3D view screenshot of case for board.
 | ![](https://github.com/RaviKachhwaha/AuraForge-50X/blob/main/docs/images/Board_3D_Case.png) | 
 | --- | 
 
+3D files are [here](https://cad.onshape.com/documents/1353a88c09e2f3f04dcebd95/w/42708214a35901e25b6ffea0/e/29e8912c1085b25bc9971c18?renderMode=0&uiState=6b0ae6b323af340b3775f6cb) on Onshape.
+
 ## 3D image of speakers case 
 
 This is a 3D view screenshot of case for speakers.
